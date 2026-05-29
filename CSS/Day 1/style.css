@@ -1,0 +1,31 @@
+/* p {
+    color: red;
+    font-size: 20px;
+}
+
+h1 {
+    background-color: rgb(106, 106, 229);
+    border: 2px solid black;
+} */
+
+body {
+    background-color: rgb(130, 129, 129);
+}
+
+
+/* h1, p {
+    color: blue;
+} */
+
+
+h1 {
+    color: rgb(170, 113, 6);
+}
+
+p {
+    color: rgb(22, 122, 22);
+}
+
+span {
+    color: blue;
+}

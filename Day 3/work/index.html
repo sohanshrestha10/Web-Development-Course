@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms Practice</title>
+</head>
+
+<body>
+
+    <h1>HTML Forms Practice Page</h1>
+
+    <p>
+        Login Form | Signup Form | Inquiry Form | Select Menu |
+        Radio Button | Checkbox | File Upload | Date Input
+    </p>
+
+
+    <hr>
+
+    <!-- LOGIN FORM -->
+
+    <h2>Login Form</h2>
+
+    <form action="" method="post">
+
+        <label for="login-email">Email:</label>
+        <input type="email" id="login-email" placeholder="Enter your email">
+
+        <br><br>
+
+        <label for="login-password">Password:</label>
+        <input type="password" id="login-password" placeholder="Enter your password">
+
+        <br><br>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <br>
+    <hr>
+
+    <!-- SIGNUP FORM -->
+
+    <h2>Signup Form</h2>
+
+    <form action="" method="post">
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <br><br>
+
+        <label for="signup-email">Email:</label>
+        <input type="email" id="signup-email" placeholder="Enter your email">
+
+        <br><br>
+
+        <label for="signup-password">Password:</label>
+        <input type="password" id="signup-password" placeholder="Create password">
+
+        <br><br>
+
+        <button type="submit">Signup</button>
+
+    </form>
+
+    <br>
+    <hr>
+
+    <!-- INQUIRY FORM -->
+
+    <h2>Inquiry Form</h2>
+
+    <form action="" method="post">
+
+        <label for="inq-name">Name:</label>
+        <input type="text" id="inq-name" placeholder="Enter your name">
+
+        <br><br>
+
+        <label for="inq-email">Email:</label>
+        <input type="email" id="inq-email" placeholder="Enter your email">
+
+        <br><br>
+
+        <label for="message">Message:</label>
+        <br>
+        <textarea id="message" rows="5" cols="40" placeholder="Write your inquiry"></textarea>
+
+        <br><br>
+
+        <button type="submit">Send Inquiry</button>
+
+    </form>
+
+    <br>
+    <hr>
+
+    <!-- SELECT MENU -->
+
+    <h2>Select Your Favorite Programming Language</h2>
+
+    <form action="https://www.youtube.com" method="post">
+
+        <label>Choose a programming language:</label>
+
+        <select name="language">
+
+            <option value="python">Python</option>
+            <option value="cpp">C++</option>
+            <option value="js">JavaScript</option>
+
+        </select>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <br>
+    <hr>
+
+    <!-- RADIO BUTTON -->
+
+    <h2>Favorite Animal</h2>
+
+    <form action="/" method="post">
+
+        <p>Choose one animal:</p>
+
+        <input type="radio" name="animal" value="hamster" id="1">
+        <label for="1">Hamster</label>
+
+        <br>
+
+        <input type="radio" name="animal" value="cat" id="2">
+        <label for="2">Cat</label>
+
+        <br>
+
+        <input type="radio" name="animal" value="dog" id="3">
+        <label for="3">Dog</label>
+
+        <br><br>
+
+        <input type="submit" value="Select One">
+
+    </form>
+
+    <br>
+    <hr>
+
+    <!-- CHECKBOX -->
+
+    <h2>Select Multiple Animals</h2>
+
+    <form action="/" method="post">
+
+        <input type="checkbox" name="animal1" value="hamster" id="4">
+        <label for="4">Hamster</label>
+
+        <br>
+
+        <input type="checkbox" name="animal2" value="cat" id="5">
+        <label for="5">Cat</label>
+
+        <br>
+
+        <input type="checkbox" name="animal3" value="dog" id="6">
+        <label for="6">Dog</label>
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+    <br>
+    <hr>
+
+    <!-- FILE UPLOAD -->
+
+    <h2>Upload File</h2>
+
+    <form action="/" method="post">
+
+        <input type="file" name="file">
+
+        <br><br>
+
+        <input type="submit" value="Upload">
+
+    </form>
+
+    <br>
+    <hr>
+
+    <!-- DATE INPUT -->
+
+    <h2>Select Trip Date</h2>
+
+    <form action="/" method="post">
+
+        <input type="date" name="trip-start" value="2026-05-22" min="2026-05-20" max="2026-05-25">
+
+    </form>
+
+    <br>
+    <hr>
+
+    <!-- DISABLED INPUT -->
+
+    <h2>Disabled Email Example</h2>
+
+    <form action="/" method="post">
+
+        <label for="email">Email:</label>
+
+        <input type="email" id="email" value="example@gmail.com" disabled>
+
+    </form>
+
+    <br><br>
+
+</body>
+
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form</title>
+</head>
+
+<body>
+
+    <form action="https://www.youtube.com" method="post">
+
+        <label>Choose a programming language:</label>
+
+        <select name="language">
+            <option value="python">Python</option>
+            <option value="cpp">C++</option>
+            <option value="js">JavaScript</option>
+        </select>
+
+        <br><br>
+
+        <!-- <input type="submit" value="Submit"> -->
+
+        <button type="submit">Click Me</button>
+
+    </form>
+
+    <br><br><br>
+
+    <form action="/html-form-submit" method="post">
+
+        <label for="message">Message:</label>
+        <textarea id="message" rows="5" cols="40" placeholder="Write your inquiry"></textarea>
+
+        <br>
+
+        <select name="fruits" required>
+            <option value="apple">APPLE</option>
+            <option value="berry">BERRY</option>
+            <option value="mango">MANGE</option>
+        </select>
+
+        <br>
+
+        <button type="submit">Click Here</button>
+
+    </form>
+
+    <br><br>
+
+    <form action="/" method="post">
+
+        <p>Choose your favorite animal:</p>
+
+        <input type="radio" name="animal" value="hamster" id="1">
+        <label for="1">Hamster</label>
+
+        <input type="radio" name="animal" value="cat" id="2">
+        <label for="2">Cat</label>
+
+        <input type="radio" name="animal" value="dog" id="3">
+        <label for="3">Dog</label>
+
+        <input type="submit" value="Select one">
+
+    </form>
+
+    <br><br>
+
+    <form action="/" method="post">
+
+        <p>Choose your favorite animal:</p>
+
+        <input type="checkbox" name="animal1" value="hamster" id="4">
+        <label for="4">Hamster</label>
+
+        <input type="checkbox" name="animal2" value="cat" id="5">
+        <label for="5">Cat</label>
+
+        <input type="checkbox" name="animal3" value="dog" id="6">
+        <label for="6">Dog</label>
+
+        <input type="submit" value="Select one">
+
+    </form>
+
+    <br><br>
+
+    <form action="/" method="post">
+
+        <input type="file" name="File">
+        <input type="submit" name="Submit">
+
+    </form>
+
+
+    <br><br>
+
+    <form action="/" method="post">
+
+        <input type="date" name="trip-start" value="2026-05-22" min="2026-05-20" max="2026-05-25">
+
+    </form>
+
+    <br><br>
+
+    <form action="/" method="post">
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email" value="terobau@gmail.com" disabled>
+        <!-- value le placeholder lai overwrite garxa. required le halnai parni and disabled le halna napauni. -->
+
+    </form>
+
+</body>
+
+</html>
